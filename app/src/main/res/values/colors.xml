@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ============================================ -->
+    <!-- APPLE-STYLE PREMIUM COLOR SYSTEM -->
+    <!-- ============================================ -->
+
+    <!-- PRIMARY COLORS -->
+    <color name="primary_purple">#2196F3</color>
+    <color name="primary_purple_pressed">#1976D2</color>
+    <color name="primary_purple_light">#BBDEFB</color>
+
+    <!-- BACKGROUNDS -->
+    <color name="app_background">#FEFEFE</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="elevated_card">#FFFFFF</color>
+
+    <!-- TEXT COLORS -->
+    <color name="text_primary">#2C2C2E</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="text_muted">#C7C7CC</color>
+
+    <!-- ACCENT COLORS -->
+    <color name="accent_pink">#2196F3</color>
+    <color name="accent_beige">#F5F1ED</color>
+    <color name="accent_classes">#2196F3</color>
+    <color name="accent_meetings">#2196F3</color>
+    <color name="accent_todos">#2196F3</color>
+    <color name="accent_alerts">#2196F3</color>
+
+    <!-- ACCENT VARIANTS -->
+    <color name="accent_classes_pressed">#1976D2</color>
+    <color name="accent_meetings_pressed">#1976D2</color>
+    <color name="accent_todos_pressed">#1976D2</color>
+    <color name="accent_alerts_pressed">#1976D2</color>
+
+    <!-- NAVIGATION COLORS -->
+    <color name="soft_nav_background">#FFFFFF</color>
+    <color name="soft_nav_selected_bg">#2196F3</color>
+    <color name="soft_nav_icon_selected">#2C2C2E</color>
+    <color name="soft_nav_icon_unselected">#8E8E93</color>
+    <color name="soft_nav_text_selected">#2C2C2E</color>
+    <color name="soft_nav_text_unselected">#8E8E93</color>
+
+    <!-- ============================================ -->
+    <!-- LEGACY COMPATIBILITY COLORS -->
+    <!-- ============================================ -->
+
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray_600">#757575</color>
+
+    <!-- Legacy Purple/Teal (mapped to new system) -->
+    <color name="purple_200">@color/primary_purple_light</color>
+    <color name="purple_500">@color/primary_purple</color>
+    <color name="purple_600">@color/primary_purple_pressed</color>
+    <color name="purple_700">@color/primary_purple_pressed</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_500">#FF00BFA5</color>
+    <color name="teal_700">#FF018786</color>
+
+    <!-- Legacy App Colors (mapped to new system) -->
+    <color name="colorPrimary">@color/primary_purple</color>
+    <color name="colorPrimaryDark">@color/primary_purple_pressed</color>
+    <color name="colorPrimaryContainer">@color/elevated_card</color>
+    <color name="colorOnPrimaryContainer">@color/text_primary</color>
+    <color name="colorSecondary">@color/primary_purple_light</color>
+    <color name="colorSecondaryContainer">@color/surface_card</color>
+    <color name="colorOnSecondary">@color/text_primary</color>
+    <color name="colorAccent">@color/primary_purple</color>
+    <color name="colorBackground">@color/app_background</color>
+    <color name="colorTextPrimary">@color/text_primary</color>
+    <color name="colorTextSecondary">@color/text_secondary</color>
+    <color name="colorDivider">@color/text_muted</color>
+    <color name="colorSurfaceVariant">@color/surface_card</color>
+    <color name="colorOnSurfaceVariant">@color/text_secondary</color>
+    <color name="colorSurface">@color/surface_card</color>
+    <color name="colorOnSurface">@color/text_primary</color>
+    <color name="colorOutline">@color/text_muted</color>
+
+    <!-- Component Colors -->
+    <color name="chip_background_color">@color/elevated_card</color>
+
+    <!-- Notification Test Colors -->
+    <color name="notification_test_background">@color/app_background</color>
+    <color name="notification_test_card_background">@color/surface_card</color>
+    <color name="notification_test_instructions_background">@color/elevated_card</color>
+    <color name="notification_test_text_primary">@color/text_primary</color>
+    <color name="notification_test_text_secondary">@color/text_secondary</color>
+
+    <!-- ============================================ -->
+    <!-- THEME COLORS -->
+    <!-- ============================================ -->
+    <color name="primary_light">@color/accent_pink</color>
+    <color name="on_primary_light">#FFFFFF</color>
+    <color name="primary_container_light">#FFFFFF</color>
+    <color name="on_primary_container_light">@color/text_primary</color>
+    <color name="secondary_light">@color/accent_beige</color>
+    <color name="on_secondary_light">@color/text_primary</color>
+    <color name="secondary_container_light">#FFFFFF</color>
+    <color name="on_secondary_container_light">@color/text_primary</color>
+    <color name="background_light">#F5F5F7</color>
+    <color name="on_background_light">@color/text_primary</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="on_surface_light">@color/text_primary</color>
+    <color name="surface_variant_light">#FFFFFF</color>
+    <color name="on_surface_variant_light">@color/text_secondary</color>
+    <color name="text_primary_light">@color/text_primary</color>
+    <color name="text_secondary_light">@color/text_secondary</color>
+    <color name="outline_light">@color/text_secondary</color>
+
+    <color name="primary_dark">@color/accent_pink</color>
+    <color name="on_primary_dark">#FFFFFF</color>
+    <color name="primary_container_dark">#FFFFFF</color>
+    <color name="on_primary_container_dark">@color/text_primary</color>
+    <color name="secondary_dark">@color/accent_beige</color>
+    <color name="on_secondary_dark">@color/text_primary</color>
+    <color name="secondary_container_dark">#FFFFFF</color>
+    <color name="on_secondary_container_dark">@color/text_primary</color>
+    <color name="background_dark">#F5F5F7</color>
+    <color name="on_background_dark">@color/text_primary</color>
+    <color name="surface_dark">#FFFFFF</color>
+    <color name="on_surface_dark">@color/text_primary</color>
+    <color name="surface_variant_dark">#FFFFFF</color>
+    <color name="on_surface_variant_dark">@color/text_secondary</color>
+    <color name="text_primary_dark">@color/text_primary</color>
+    <color name="text_secondary_dark">@color/text_secondary</color>
+
+    <!-- Enhanced UI Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_shadow">#0A000000</color>
+    <color name="ripple_color">#1A2196F3</color>
+    <color name="gradient_start">@color/accent_pink</color>
+    <color name="gradient_end">@color/primary_purple_pressed</color>
+    
+    <!-- Premium Button Colors -->
+    <color name="lavender_start">@color/accent_pink</color>
+    <color name="lavender_end">@color/primary_purple_pressed</color>
+
+    <!-- ============================================ -->
+    <!-- FEATURE-SPECIFIC COLORS (Using new accents) -->
+    <!-- ============================================ -->
+
+    <!-- Class Colors -->
+    <color name="class_color_primary">@color/accent_pink</color>
+    <color name="class_color_secondary">@color/text_secondary</color>
+    <color name="class_color_container">#FFFFFF</color>
+    <color name="on_class_color_container">@color/text_primary</color>
+
+    <!-- Meeting Colors -->
+    <color name="meeting_color_primary">@color/accent_pink</color>
+    <color name="meeting_color_secondary">@color/text_secondary</color>
+    <color name="meeting_color_container">#FFFFFF</color>
+    <color name="on_meeting_color_container">@color/text_primary</color>
+
+    <!-- Status Colors -->
+    <color name="status_active">@color/accent_pink</color>
+    <color name="status_pending">@color/accent_beige</color>
+    <color name="status_completed">@color/text_secondary</color>
+    <color name="status_cancelled">@color/text_secondary</color>
+
+    <!-- Legacy Status Colors -->
+    <color name="colorSuccess">@color/accent_pink</color>
+    <color name="colorWarning">@color/accent_beige</color>
+    <color name="colorError">@color/accent_pink</color>
+    <color name="colorInfo">@color/accent_beige</color>
+
+    <!-- Completion Status Colors -->
+    <color name="completed_background">#FFFFFF</color>
+    <color name="completed_text">@color/accent_pink</color>
+
+    <!-- ToDo Priority Colors -->
+    <color name="priority_low">@color/accent_beige</color>
+    <color name="priority_medium">@color/accent_beige</color>
+    <color name="priority_high">@color/accent_pink</color>
+    <color name="priority_urgent">@color/accent_pink</color>
+
+    <!-- Timetable Colors -->
+    <color name="monday_color">#FFFFFF</color>
+    <color name="tuesday_color">#FFFFFF</color>
+    <color name="wednesday_color">#FFFFFF</color>
+    <color name="thursday_color">#FFFFFF</color>
+    <color name="friday_color">#FFFFFF</color>
+    <color name="saturday_color">#FFFFFF</color>
+    <color name="sunday_color">#FFFFFF</color>
+    <color name="timetable_grid_line">@color/text_secondary</color>
+    <color name="timetable_header_text">@color/text_primary</color>
+    <color name="timetable_time_text">@color/text_secondary</color>
+</resources>

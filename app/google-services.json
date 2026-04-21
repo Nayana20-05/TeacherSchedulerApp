@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "547645801811",
+    "project_id": "teacherscheduler-c56b6",
+    "storage_bucket": "teacherscheduler-c56b6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:547645801811:android:de6c46e3dee2ca327e4da6",
+        "android_client_info": {
+          "package_name": "com.example.teacherscheduler"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9GD8ee6qSTOf9LWyA1umlBrV8mJzq1Tc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
